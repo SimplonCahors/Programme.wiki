@@ -2,7 +2,7 @@
 
 ## Programme
 
-- Semaine 1 - Prairie
-- Semaine 2
-- Semaine 3
-- ...
+### Semaine 1 - Prairie
+### Semaine 2 - Prairie
+### Semaine 3
+...
