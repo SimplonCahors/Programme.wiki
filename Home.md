@@ -38,7 +38,7 @@
 
 #### J7
 * Comprendre comment réussir/louper sa formation 
-* Team Building (TDB)
+* Projet #2 : Défi Intégration > Le rendre dynamique avec du PHP
 
 #### J8
 * Sujet de veille : Présentation du PHP | Framework vs CMS
@@ -50,4 +50,4 @@
 
 #### J10
 * Petit Déj
-* Projet #2 : Défi Intégration > Le rendre dynamique avec du PHP
+* Team Building (TDB)
