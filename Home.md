@@ -13,7 +13,7 @@
 * Sujet de veille : Méthodes agiles et Cycle en V
 * Mise en place de slack
 * Scrum de la prairie
-* Projet #1 CV : Wireframes desktop et mobile
+* Projet #1 CV : Wireframes desktop et mobile | [Instructions](https://github.com/SimplonCahors/Programme/blob/master/Projet%231%20CV.pdf)
 
 #### J3
 * Sujet de veille : Github / Git
@@ -50,4 +50,4 @@
 
 #### J10
 * Petit Déj
-* Team Building (TDB)
+* Team Building (TBD)
