@@ -35,6 +35,7 @@
 #### J6
 * Sujet de veille : Base de données
 * Exercice Base de données
+* Rédiger une charte de vie
 
 #### J7
 * Comprendre comment réussir/louper sa formation 
