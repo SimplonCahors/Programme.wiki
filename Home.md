@@ -20,8 +20,8 @@
 * Création de son compte GitHub
 * Hacking challenge (depuis sa console)  
 Le but est d’apprendre à utiliser “l’inspecteur” de firefox (https://developer.mozilla.org/fr/docs/Outils/Inspecteur)
-Il faut choisir un site web et modifié le contenu à l'aide de l'inspecteur
-Faire un capture d'écran du site modifié et la postée sur Slack
+Il faut choisir un site web et modifier le contenu à l'aide de l'inspecteur
+Faire une capture d'écran du site modifié et la poster sur Slack
 (!) Attention, lorsque l'on édite l'HTML d'une page via l'inspecteur, il n'est pas possible d'enregistrer les modifications.
 * Projet #1 CV : Développement
 
