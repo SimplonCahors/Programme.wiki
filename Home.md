@@ -27,7 +27,7 @@ Faire une capture d'écran du site modifié et la poster sur Slack
 
 #### J4
 * Sujet de veille : Editeur de texte / IDE
-* Exercice Full JS
+* Exercice Full JS | [Instructions](https://github.com/SimplonCahors/Programme/blob/master/Projet%232_calculatriceJS.pdf)
 * Projet #1 CV : Développement (si le JS est digéré)
 
 #### J5
