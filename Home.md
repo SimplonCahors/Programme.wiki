@@ -16,9 +16,9 @@ Coming soon !
 # Tools
 ___
 
-* [Ressources](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Ressources)
-* [Tutoriel](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Tutoriel)
-* [Lexique : apprendre à parler dev web](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Apprendre-%C3%A0-parler-dev-web)
+* [Ressources](https://github.com/SimplonCahors/Programme/wiki/Ressources)
+* [Tutoriel](https://github.com/SimplonCahors/Programme/wiki/Tutoriel)
+* [Lexique : apprendre à parler dev web](https://github.com/SimplonCahors/Programme/wiki/Apprendre-%C3%A0-parler-dev-web)
 
 
 # Programme
