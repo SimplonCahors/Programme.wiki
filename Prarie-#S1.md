@@ -33,3 +33,7 @@ Faire une capture d'écran du site modifié et la poster sur Slack
 #### J5
 * Sujet de veille : OpenSource
 * Projet #2 : Défi Intégration
+  * Contraintes : 
+    * Utiliser Trello
+    * Un seul repository
+    * image libre de droit (gratuit)
