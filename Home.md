@@ -24,7 +24,7 @@ ___
 # Programme
 ___
 
-[Programme semaine par semaine]()   
+[Programme semaine par semaine](https://github.com/SimplonCahors/Programme/wiki/Programme-semaine-par-semaine)   
 
 # Nos apprenants ont un incroyable talent (voire plusieurs)
 ___
