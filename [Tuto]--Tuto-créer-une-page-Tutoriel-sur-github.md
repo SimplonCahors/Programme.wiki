@@ -1,4 +1,4 @@
-# Tuto créer un page Tutoriel sur github
+# Tuto créer une page Tutoriel sur github
 ___
 
 ### 1. Créer une nouvelle page :
