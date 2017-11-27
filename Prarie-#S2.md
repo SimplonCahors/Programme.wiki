@@ -21,7 +21,7 @@
 * Petit Déj
 * Team Building (TBD)
 
-#### Kata :
+#### Codewars Kata :
 * 8kyu :
   * [Return negative](https://www.codewars.com/kata/return-negative/train/javascript)
   * [Third angle of a triangle](https://www.codewars.com/kata/third-angle-of-a-triangle/train/javascript)
