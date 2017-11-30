@@ -22,10 +22,10 @@ Ces outils seront nécessaires pour votre environement de travail :
 
 Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous seront assignés par table :
 
-    Table 1 : Foundation
-    Table 2 : Bootstrap
-    Table 3 : Semantic UI
-    Table 4 : Materialize
+ - Table 1 : Foundation
+ - Table 2 : Bootstrap
+ - Table 3 : Semantic UI
+ - Table 4 : Materialize
 
 ## Mardi
 
@@ -33,10 +33,10 @@ Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous 
 
 Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous seront assignés par table. Cette fois, on fait tourner les frameworks
 
-    * Table 1 : Materialize
-    * Table 2 : Foundation
-    * Table 3 : Bootstrap
-    * Table 4 : Semantic UI
+ - Table 1 : Materialize
+ - Table 2 : Foundation
+ - Table 3 : Bootstrap
+ - Table 4 : Semantic UI
 
 ##### Bonus
 Et si vous utilisiez tous ces nouveaux outils pour améliorer votre CV?
@@ -46,11 +46,11 @@ Et si vous utilisiez tous ces nouveaux outils pour améliorer votre CV?
 #### Projet AirBnB : Reloaded
 
 Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous seront assignés par table. Cette fois, on fait tourner les frameworks
-
-    * Table 1 : Semantic UI
-    * Table 2 : Materialize
-    * Table 3 : Foundation
-    * Table 4 : Bootstrap
+ 
+ - Table 1 : Semantic UI
+ - Table 2 : Materialize
+ - Table 3 : Foundation
+ - Table 4 : Bootstrap
 
 ## Jeudi
 
