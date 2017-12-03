@@ -39,7 +39,7 @@ Php dispose maintenant des donnees nécessaires à la création du formulaire : 
 `<?php foreach ($mes_donnees as $ligne_donnees) {  
 print '<option value=' . $ligne_donnees['_id_mesdonnees'] . '>' . $ligne_donnees['_nom_mesdonnees'] . '</option>'; }?>`  
 
-* Ce qui signifie qu'à chaque itération de la boucle (une pour chaque ligne de votre table), PHP créera une balise `<option></option>` avec pour value l'id de la ligne et pour contenu le champ correspondant.
+* Ce qui signifie qu'à chaque itération de la boucle (une pour chaque ligne de votre table), PHP ajoutera une balise `<option></option>` avec pour value l'id de la ligne et pour contenu le champ correspondant.
 
 
 * Normalement, c'est bon : un coup de F5 dans votre navigateur, et vous devriez voir une superbe liste déroulante apparaître.       
@@ -47,6 +47,9 @@ print '<option value=' . $ligne_donnees['_id_mesdonnees'] . '>' . $ligne_donnees
 
 
 ***   
+
+***
+
 
 _Tuto by Célia_ :-)
   
