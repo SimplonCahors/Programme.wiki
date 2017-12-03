@@ -6,7 +6,7 @@ https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et
 
 ### Etape 1 : codage des requêtes SQL   
 
-* Pour commencez, placez un script `<?php  ?>` au sommet de votre fichier votre_page.php.  
+* Pour commencer, placez un script `<?php  ?>` au sommet de votre fichier votre_page.php.  
 
 * A l'intérieur de ces balises, on va d'abord utiliser la fonction `mysqli_connect()` pour stocker dans une variable les paramètres de connexion à la bdd  :   
 `$db = mysqli_connect('localhost', 'root', '[mon mot de passe MySQL]', '[nom de ma base]')`
