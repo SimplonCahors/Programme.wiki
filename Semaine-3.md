@@ -5,7 +5,7 @@
 
 ## Lundi
 #### Installations des Outils
-Ces outils seront nécessaires pour votre environement de travail :
+Ces outils seront nécessaires pour votre environnement de travail :
 * [Nodejs](https://nodejs.org/en/),
 * [NPM](https://www.npmjs.com/),
 * [Browser-sync](https://www.browsersync.io/)
