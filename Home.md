@@ -6,6 +6,7 @@ ___
 
 ## Présentations
 
+[Liste d'idées d'un projet fil rouge](https://github.com/SimplonCahors/Programme/wiki/Liste-des-id%C3%A9es-de-projet-fil-rouge.)
 
 ## Dates
 
