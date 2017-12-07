@@ -55,14 +55,14 @@ Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous 
 ## Jeudi
 
 ##### Exercice intro au javascript : 
- 
-* [Mini-CRM](https://github.com/SimplonSt-Gaudens/mini-crm)
-* [love-pandas](https://github.com/SimplonSt-Gaudens/love-pandas)
+
 * [jquery-switcher](https://github.com/SimplonSt-Gaudens/jquery-switcher)
 * [jq-bienvenue](https://github.com/SimplonSt-Gaudens/jq-bienvenue)
 * [jq-cookie-clicker](https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
 * [jq-colors](https://github.com/SimplonSt-Gaudens/jq-colors)
 * [mini-crm](https://github.com/SimplonSt-Gaudens/mini-crm)
+* [Mini-CRM](https://github.com/SimplonSt-Gaudens/mini-crm)
+* [love-pandas](https://github.com/SimplonSt-Gaudens/love-pandas)
 
 ## Vendredi
 
