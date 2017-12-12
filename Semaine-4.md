@@ -14,7 +14,8 @@ Utilisation de Webpack
 TDB
 
 ## Jeudi 
-TDB
+### Ajax
+Exo : [Météo](https://github.com/SimplonCahors/Meteo)
 
 ## Vendredi 
 TDB
