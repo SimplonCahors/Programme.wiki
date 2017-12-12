@@ -4,12 +4,15 @@
 * Découverte de Gulp / Webpack
 
 ## Lundi
+### Révisions
 CSS : Exercices simple / Utilisation de Flexbox
 
 ## Mardi
+### Découverte
 Utilisation de Gulp
 Utilisation de Webpack
-Exo [Back To Basic]
+### SASS / JS intégration
+Projet [Back To Basic](https://github.com/SimplonCahors/Back_To_Basic)
 
 ## Mercredi
 ### SASS / JS intégration
