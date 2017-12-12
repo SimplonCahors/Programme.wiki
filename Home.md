@@ -27,7 +27,7 @@ ___
 
 [Programme semaine par semaine](https://github.com/SimplonCahors/Programme/wiki/Programme-semaine-par-semaine)   
 
-# Nos apprenants ont un incroyable talent (voire plusieurs)
+# Nos apprenants ont un incroyable talent (voir plusieurs)
 ___
 * [Liens utiles pour chacun]()
 * [La page facebook de la promo](https://www.facebook.com/simplon.occitanie)
