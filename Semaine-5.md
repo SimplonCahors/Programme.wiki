@@ -1,18 +1,24 @@
-# Semaine 4
+# Semaine 5
 ## Objectifs
-TBD
+Découverte de Wordpress
+Intégration SASS/JS
 
 ## Lundi
-TBD
+### Découverte du CMS Wordpress
+Installation de Worpress
+Récupération du projet de Tristan
 
 ## Mardi
-TBD
+### Découverte du CMS Wordpress
+Travail en groupe sur le projet de Tristan
 
 ## Mercredi 
-TDB
+### SASS / JS intégration
+Projet [Back To Basic](https://github.com/SimplonCahors/Back_To_Basic)
 
 ## Jeudi 
-TDB
+### SASS / JS intégration
+Projet [Back To Basic](https://github.com/SimplonCahors/Back_To_Basic)
 
 ## Vendredi 
 TDB
