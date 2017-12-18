@@ -32,4 +32,34 @@ Budget : 0 €
 => osmonutrition.com  
 
 Facebook : SIK ProjectNutrition  
-Instagram : idem  
+Instagram : idem
+
+
+
+## Architecture
+  
+ACCUEIL  
+  
+A-PROPOS  
+  
+PRODUITS  
+=> Fiches Produits  
+  
+ACCESSOIRES :  
+Homme => Fiches Accessoires  
+Femme  => Fiches Accessoires  
+  
+BLOG  
+Page générale => Articles  
+  
+CONTACT  
+  
+PANIER  
+Panier => Tunnel de commande  
+  
+CGV  
+Mentions légales  
+Mon compte  
+Connexion  
+Inscription  
+Récupération du mot de passe  
