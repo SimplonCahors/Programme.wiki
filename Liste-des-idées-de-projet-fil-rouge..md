@@ -3,3 +3,5 @@
 * Par Célia : **Un site d'atelier de lutherie à Cahors,** à refaire: [Pointes aux armes.]( http://www.pointes-aux-ames.fr/francais/accueil.htm) Pour des amis.
 
 * Par Mikael: un site pour une association. C'est une bibliotheque municipale de village. Ils souhaitent ajouter des livres avec photos, mettre des animations qu'ils proposent et les infos les concernant
+
+* Par Raphaël: création du site d'une agence d'architecture. Front HTML/CSS/JS. Backoffice d'administration du contenu.
