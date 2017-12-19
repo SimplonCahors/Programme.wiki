@@ -6,7 +6,7 @@ ___
 
 # Présentations
 
-[Liste d'idées d'un projet fil rouge](https://github.com/SimplonCahors/Programme/wiki/Liste-des-id%C3%A9es-de-projet-fil-rouge.)
+[Liste d'idées de projets Pédagos / fil rouge](https://github.com/SimplonCahors/Programme/wiki/Liste-des-id%C3%A9es-de-projet-fil-rouge.)
 
 [Ressources projet Tristan](https://github.com/SimplonCahors/Programme/wiki/Ressources-Projet-Tristan)
 
