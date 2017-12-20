@@ -18,7 +18,8 @@ Projet [Back To Basic](https://github.com/SimplonCahors/Back_To_Basic)
 
 ## Jeudi 
 ### SASS / JS intégration
-Projet [Back To Basic](https://github.com/SimplonCahors/Back_To_Basic)
+* Projet [Back To Basic](https://github.com/SimplonCahors/Back_To_Basic)
+* Exo : [Todo List](https://github.com/SimplonCahors/Todo_List)
 
 ## Vendredi 
-TDB
+* Exo : [Todo List](https://github.com/SimplonCahors/Todo_List)
