@@ -66,3 +66,6 @@ Récupération du mot de passe
 
 ## Recherche:
 La gestion de stock s'initialise à la création du produit et se modifie via la page du produit en elle-même.
+
+## Création fiche produit:
+Pour créer une fiche produit, il faut se rendre dans l'onglet produits sur wordpress et ensuite, au dessus de la liste des produits existants, se trouve un bouton **ajouter un produit**, rentrez ensuite les informations relatives au produit dans la rubrique **données produits** puis une **description**, ensuite appuyez sur  le bouton **publier** dans la rubrique **publier** en haut a droite de la page. 
