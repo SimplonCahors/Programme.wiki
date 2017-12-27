@@ -63,3 +63,6 @@ Mon compte
 Connexion  
 Inscription  
 Récupération du mot de passe  
+
+## Recherche:
+La gestion de stock s'initialise à la création du produit et se modifie via la page du produit en elle-même.
