@@ -4,4 +4,7 @@
 
 * Par Mikael: un site pour une association. C'est une bibliotheque municipale de village. Ils souhaitent ajouter des livres avec photos, mettre des animations qu'ils proposent et les infos les concernant
 
-* Par Raphaël: création du site d'une agence d'architecture. Front HTML/CSS/JS. Backoffice d'administration du contenu.
+* Par Raphaël: création du site d'une agence d'architecture. Front HTML/CSS/JS. Backoffice d'administration du contenu. Lien vers sites web référence :  
+-https://www.v2sarchitectes.fr/  
+-http://www.a-mm.fr/  
+-http://www.w-architectures.com/
