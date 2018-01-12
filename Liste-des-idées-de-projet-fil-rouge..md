@@ -8,3 +8,5 @@
 -https://www.v2sarchitectes.fr/  
 -http://www.a-mm.fr/  
 -http://www.w-architectures.com/
+
+* Par Raphaël: création d'un site vitrine pour une compagnie de danse Contemporaire / Africaine BTDancePoject. Client américain (L'anglais sera utilisé pour les échanges avec le client)
