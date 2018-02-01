@@ -1,0 +1,87 @@
+# Installation de Drupal pour un nouveau projet :
+
+
+Nécessite curl en premier lieu :
+`sudo apt-get install curl`
+
+Installer composer via curl :
+`url -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer`
+    
+Maintenant, installer une structure Drupal via composer:
+`composer create-project drupal-composer/drupal-project:8.x-dev  --stability dev --no-interaction`
+
+
+
+
+## Installation Drush :
+`wget -O drush.phar https://github.com/drush-ops/drush-launcher/releases/download/0.5.1/drush.phar`
+`chmod +x drush.phar`
+`sudo mv drush.phar /usr/local/bin/drush`
+
+
+
+## Options utiles pour drupal pour commencer :
+Configuration > performance 
+Décocher “Agréger les fichiers CSS” && “Agréger les fichiers JavaScript”
+Configuration > journalisation et erreurs
+Messages d'erreur à afficher > Tous les messages, avec les informations de trace
+
+
+
+
+## Quand on push un git avec drush :
+
+### Première fois :
+Dans /web/sites/default, créer un fichier settings.php
+copier / coller le contenu du fichier default_settings.php dans le fichier créé
+Ajouter le contenu à la fin du fichier settings.php original (demander au créateur du git)
+Aller dans /web dans le terminal
+`Mkdir ../database`
+
+### Chaque fois (première fois incluse):
+Aller dans /web dans le terminal
+`drush sql:dump > ../database/bdd.sql`
+`drush config-export`
+
+
+
+
+## Quand on pull un git avec un drush :
+
+Commencer par pull
+
+### Première fois :
+Dans le dossier de base :
+`composer install` 
+
+### Chaque fois :
+Dans /web
+`drush sql:cli    < ../database/bdd.sql`
+`drush config-import`
+
+
+
+
+
+## Utilisation Composer + Drush pour ajouter des modules à drupal:
+
+Dans le dossier de base de Drupal :
+Composer est comme npm, permet de gérer les fichiers/dossiers
+
+* `composer`                                Donne toutes les commandes accessibles
+* `composer require drupal/redirect`        Installe le module “redirect”
+* `composer install`                        installe tous les composants présents dans composer.json
+* `composer remove drupal/redirect`         Enlève le module “redirect”
+
+Dans le dossier /web :
+* drush donne la possibilité d’utiliser une interface commande pour drupal
+* `drush`                            Donne toutes les commandes
+* `drush status`                     Statut du drupal
+* `drush en redirect`                Active les modules 
+* `drush cr`                         vide le cache
+* `drush user-login`                 permet de s’authentifier sur le site (si on n’a pas le mdp admin)
+* `mkdir ../database`                crée dossier database
+* `drush sql:dump > ../database/bdd.sql`          exporte la database utilisée dans le dossier database 
+* `drush sql:cli    < ../database/bdd.sql`        importe la base de données
+* `drush config-export`              exporte les configurations en cours pour drupal
+* `drush config-import`              importe les configurations en cours pour drupal
