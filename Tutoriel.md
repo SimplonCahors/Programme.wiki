@@ -9,3 +9,5 @@
  - :desktop_computer: [ Tuto Installation et utilisation de Gulp](https://github.com/SimplonCahors/Programme/wiki/%5BTUTO%5D-Installation-et-utilisation-de-gulp)
 
 - [Tuto installation & utilisation Drupal](https://github.com/SimplonCahors/Programme/wiki/%5BTuto%5D-installation-Drupal---quelques-commandes-n%C3%A9cessaires)
+
+- [Tuto permissions & chmod](https://github.com/SimplonCahors/Programme/wiki/%5BTuto%5D-droits-des-dossiers-et-fichiers)
