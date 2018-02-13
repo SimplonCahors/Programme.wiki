@@ -12,7 +12,7 @@ Pour créer un Virtual Host, il faut d'abord créer un dossier (ou utiliser un d
 
 5. Ecrivez : 
 ```
-<VirtualHost *:80>
+<VirtualHost 127.0.0.1:80>
 	ServerName [nom_du_site].dev
 	DocumentRoot "/home/[votre_nom]/[votre_dossier]/"
 	<Directory "/home/[votre_nom]/[votre_dossier]/">
