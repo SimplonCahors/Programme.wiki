@@ -32,7 +32,7 @@ Le dossier /default/files contient les images/medias, et nécessite d'avoir tous
 
 
 
-## Quand on push un git avec drush :
+## Quand on push un git avec drush (lire jusqu'au bout !):
 
 ### Première fois :
 Dans /web/sites/default, créer un fichier settings.php
@@ -61,9 +61,21 @@ Dans le dossier de base :
 `composer install` 
 
 ### Chaque fois :
+
 Dans /web
 `drush config-import`
 `drush cr`
+
+
+
+## Bonne manière habituelle de pull/push  :
+
+`drush config-export`
+`git pull`
+`drush config-import`
+`drush cr`
+`git push`
+De cette manière, on réduit le risque de perdre des modifications sur des components sur lesquels plusieurs personnes travaillent
 
 
 
