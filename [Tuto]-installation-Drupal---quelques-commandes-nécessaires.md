@@ -37,12 +37,13 @@ Messages d'erreur à afficher > Tous les messages, avec les informations de trac
 Dans /web/sites/default, créer un fichier settings.php
 copier / coller le contenu du fichier default_settings.php dans le fichier créé
 Ajouter le contenu à la fin du fichier settings.php original (demander au créateur du git)
+Le fichier settings.php contient les informations de connexion à la base de données. La ligne hash-salt permet de transmettre des informations cryptées.
 Aller dans /web dans le terminal
 `Mkdir ../database`
+`drush sql:dump > ../database/bdd.sql`
 
 ### Chaque fois (première fois incluse):
 Aller dans /web dans le terminal
-`drush sql:dump > ../database/bdd.sql`
 `drush config-export`
 
 
@@ -54,11 +55,11 @@ Commencer par pull
 
 ### Première fois :
 Dans le dossier de base :
+`drush sql:cli    < ../database/bdd.sql`
 `composer install` 
 
 ### Chaque fois :
 Dans /web
-`drush sql:cli    < ../database/bdd.sql`
 `drush config-import`
 
 
