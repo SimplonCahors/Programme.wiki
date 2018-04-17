@@ -45,6 +45,7 @@ Aller dans /web dans le terminal
 ### Chaque fois (première fois incluse):
 Aller dans /web dans le terminal
 `drush config-export`
+`drush cr`
 
 
 
@@ -61,7 +62,7 @@ Dans le dossier de base :
 ### Chaque fois :
 Dans /web
 `drush config-import`
-
+`drush cr`
 
 
 
@@ -86,5 +87,5 @@ Dans le dossier /web :
 * `mkdir ../database`                crée dossier database
 * `drush sql:dump > ../database/bdd.sql`          exporte la database utilisée dans le dossier database 
 * `drush sql:cli    < ../database/bdd.sql`        importe la base de données
-* `drush config-export`              exporte les configurations en cours pour drupal
-* `drush config-import`              importe les configurations en cours pour drupal
+* `drush config-export`              exporte les configurations de la bdd dans le code drupal
+* `drush config-import`              importe les configurations du code drupal vers la bdd
