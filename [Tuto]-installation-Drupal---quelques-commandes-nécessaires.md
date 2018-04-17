@@ -10,9 +10,9 @@ Installer composer via curl :
 Maintenant, installer une structure Drupal via composer:
 `composer create-project drupal-composer/drupal-project:8.x-dev  --stability dev --no-interaction`
 
-Démarrer un Local Host : `php -S 0.0.0.0:8000`
+Démarrer un Local Host dans ./web: `php -S 0.0.0.0:8000`
 
-Aller sur `http://localhost:8000/web/core/install.php`
+Aller sur `http://localhost:8000/core/install.php`
 
 
 ## Installation Drush :
