@@ -27,6 +27,7 @@ Configuration > performance
 Décocher “Agréger les fichiers CSS” && “Agréger les fichiers JavaScript”
 Configuration > journalisation et erreurs
 Messages d'erreur à afficher > Tous les messages, avec les informations de trace
+Le dossier /default/files contient les images/medias, et nécessite d'avoir tous les droits. Drupal les change normalement mais en cas de soucis, chmod 777.
 
 
 
@@ -37,7 +38,7 @@ Messages d'erreur à afficher > Tous les messages, avec les informations de trac
 Dans /web/sites/default, créer un fichier settings.php
 copier / coller le contenu du fichier default_settings.php dans le fichier créé
 Ajouter le contenu à la fin du fichier settings.php original (demander au créateur du git)
-Le fichier settings.php contient les informations de connexion à la base de données. La ligne hash-salt permet de transmettre des informations cryptées.
+Le fichier settings.php contient les informations de connexion à la base de données. La ligne hash-salt permet de transmettre le cryptage.
 Aller dans /web dans le terminal
 `Mkdir ../database`
 `drush sql:dump > ../database/bdd.sql`
@@ -81,7 +82,7 @@ Dans le dossier /web :
 * drush donne la possibilité d’utiliser une interface commande pour drupal
 * `drush`                            Donne toutes les commandes
 * `drush status`                     Statut du drupal
-* `drush en redirect`                Active les modules 
+* `drush en redirect`                Active le module redirect
 * `drush cr`                         vide le cache
 * `drush user-login`                 permet de s’authentifier sur le site (si on n’a pas le mdp admin)
 * `mkdir ../database`                crée dossier database
