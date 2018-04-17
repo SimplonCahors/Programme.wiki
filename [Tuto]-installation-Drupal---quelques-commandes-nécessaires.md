@@ -70,11 +70,11 @@ Dans /web
 
 ## Bonne manière habituelle de pull/push  :
 
-`drush config-export`
-`git pull`
-`drush config-import`
-`drush cr`
-`git push`
+* `drush config-export`
+* `git pull`
+* `drush config-import`
+* `drush cr`
+* `git push`
 De cette manière, on réduit le risque de perdre des modifications sur des components sur lesquels plusieurs personnes travaillent
 
 
