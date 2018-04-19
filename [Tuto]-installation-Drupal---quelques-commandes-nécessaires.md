@@ -5,7 +5,7 @@ Nécessite curl en premier lieu :
 `sudo apt-get install curl`
 
 Installer composer via curl :
-`url -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer`
+`curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer`
     
 Maintenant, installer une structure Drupal via composer:
 `composer create-project drupal-composer/drupal-project:8.x-dev  --stability dev --no-interaction`
